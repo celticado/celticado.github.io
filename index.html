@@ -384,5 +384,8 @@
       </footer>
     </div>
     <script src="hark.js"></script>
+    <script>
+      document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="songs/">Songs</a>'); });
+    </script>
   </body>
 </html>
