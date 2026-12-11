@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Celticado: Celtic Music for Your Wedding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      .x-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 16px; }
+      .x-video { margin: 0; }
+      .x-video a { display: block; color: inherit; text-decoration: none; border-radius: var(--r-m); }
+      .x-video__frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-m); overflow: hidden; background: var(--fill-tertiary); }
+      .x-video__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.34); transition: transform var(--dur-quick) var(--ease-out); }
+      .x-video a:hover .x-video__frame img { transform: scale(1.38); }
+      .x-video__play { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: var(--r-pill); background: var(--mat-regular); backdrop-filter: var(--hark-blur); -webkit-backdrop-filter: var(--hark-blur); box-shadow: var(--hark-shadow); display: grid; place-items: center; color: var(--text-primary); }
+      .x-video__play svg { width: 20px; height: 20px; margin-left: 3px; fill: currentColor; }
+      .x-video__title { font: var(--type-label); color: var(--text-primary); padding: 10px 4px 0; margin: 0; }
+      .x-video__src { display: block; font: var(--type-small); color: var(--text-secondary); padding: 2px 4px 0; }
+      .x-tile figcaption { font: var(--type-small); color: var(--text-secondary); padding: 10px 4px 0; }
+      .x-tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
+      .x-track { margin: 0; border-radius: var(--r-l); overflow: hidden; background: var(--fill-tertiary); display: flex; flex-direction: column; }
+      .x-track img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+      .x-track__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+      .x-track h3 { font: var(--type-label); margin: 0; }
+      .x-track .links { margin-top: auto; }
+      .x-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+      .x-tile { margin: 0; }
+      .x-tile img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-m); background: var(--fill-tertiary); }
+      .x-cite { font: var(--type-small); color: var(--text-secondary); margin: 0; }
+      .x-gap { margin-top: 20px; }
+      .x-sub { font: var(--type-heading); color: var(--text-primary); margin: 40px 0 16px; }
+      @media (max-width: 599px) { .x-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="celticado-hero-duo.jpg" alt="The Celticado duo in white shirts playing guitar and fiddle at an indoor gig" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Celtic music for your wedding</p>
+            <h1>Celticado</h1>
+            <p class="hero__sub">Lively, soul-stirring melodies inspired by deep Celtic roots. Music to lift the room and light the heart.</p>
+            <p class="hero__meta">A Celtic wedding duo on fiddle, mandolin and guitar</p>
+          </div>
+          <aside class="callout" aria-label="Check your date">
+            <p class="callout__head"><span class="hark-mark" data-size="16"></span> Check your date</p>
+            <p class="callout__lead"><strong>Is your day free?</strong> Email us your date and venue.</p>
+            <a class="btn" href="mailto:celticado@gmail.com?subject=Wedding%20inquiry">Email us</a>
+          </aside>
+        </section>
+
+        <section class="section" id="about" data-nav="About">
+          <div class="head">
+            <p class="head__eyebrow">About the duo</p>
+            <h2>We're not here to put on a show; we're here to serve the occasion.</h2>
+          </div>
+          <div class="prose">
+            <p>Celticado is a Celtic wedding duo built on years of shared musicianship and a deep respect for the traditions that shaped us. We believe the best wedding music doesn't overwhelm the moment; it supports it, gives it space, and brings people together in a way that feels both timeless and alive.</p>
+            <p>Our sound grows out of the old Irish, Scottish and Atlantic traditions, shaped by the steady pulse of dance tunes and the warmth of heartfelt melodies.</p>
+          </div>
+        </section>
+
+        <section class="section" id="day" data-nav="Your day">
+          <div class="head">
+            <p class="head__eyebrow">For your day</p>
+            <h2>Music for every part of the wedding.</h2>
+          </div>
+          <div class="cards">
+            <div>
+              <h3>Ceremony</h3>
+              <p class="quote">"We can play anything you want. All we need is a little time to prepare it properly."</p>
+              <p>Traditional airs, a favorite song, or a piece that means something to your family.</p>
+            </div>
+            <div>
+              <h3>Cocktail hour</h3>
+              <p>Bright jigs and reels that lift a room without ever overpowering it.</p>
+            </div>
+            <div>
+              <h3>Reception</h3>
+              <p>Dance tunes built for floors and feet, plus the old ballads, some sung in the sean-nós style.</p>
+            </div>
+          </div>
+          <p class="fineprint x-gap">We also play private parties, other ceremonies, funerals and wakes.</p>
+        </section>
+
+        <section class="section" id="watch" data-nav="Watch">
+          <div class="head">
+            <p class="head__eyebrow">Watch us play</p>
+            <h2>See the duo live.</h2>
+          </div>
+          <div class="x-videos">
+            <figure class="x-video">
+              <a href="https://www.youtube.com/watch?v=ZdfBxDDAIww" target="_blank" rel="noopener">
+                <div class="x-video__frame"><img src="yt-ZdfBxDDAIww.jpg" alt="" /><span class="x-video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+                <p class="x-video__title">The Bride Groom's Delight<span class="x-video__src">Watch on YouTube</span></p>
+              </a>
+            </figure>
+            <figure class="x-video">
+              <a href="https://www.youtube.com/watch?v=FeH07A97YAQ" target="_blank" rel="noopener">
+                <div class="x-video__frame"><img src="yt-FeH07A97YAQ.jpg" alt="" loading="lazy" /><span class="x-video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+                <p class="x-video__title">Carolan's Welcome<span class="x-video__src">Watch on YouTube</span></p>
+              </a>
+            </figure>
+            <figure class="x-video">
+              <a href="https://www.youtube.com/watch?v=COfM4ovqmHM" target="_blank" rel="noopener">
+                <div class="x-video__frame"><img src="yt-COfM4ovqmHM.jpg" alt="" loading="lazy" /><span class="x-video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+                <p class="x-video__title">Crossing The Pond: Are Ye Sleepin' Maggie?<span class="x-video__src">Watch on YouTube</span></p>
+              </a>
+            </figure>
+            <figure class="x-video">
+              <a href="https://www.youtube.com/watch?v=1H65crrdb00" target="_blank" rel="noopener">
+                <div class="x-video__frame"><img src="yt-1H65crrdb00.jpg" alt="" loading="lazy" /><span class="x-video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+                <p class="x-video__title">A Dirty Old Town<span class="x-video__src">Watch on YouTube</span></p>
+              </a>
+            </figure>
+          </div>
+          <div class="links x-gap">
+            <a class="btn" href="https://www.youtube.com/@celticado/videos" target="_blank" rel="noopener">More live videos on YouTube</a>
+          </div>
+        </section>
+
+        <section class="section" id="listen" data-nav="Listen">
+          <div class="head">
+            <p class="head__eyebrow">Listen</p>
+            <h2>Three recordings to start with.</h2>
+          </div>
+          <div class="x-tracks">
+            <article class="x-track">
+              <img src="sc-crosswind-reels.jpg" alt="Crosswind Reels artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Crosswind Reels</h3>
+                <div class="links">
+                  <a class="btn" href="https://soundcloud.com/celticado/crosswind-reels" target="_blank" rel="noopener">Listen</a>
+                  <a class="btn" href="https://celticado.bandcamp.com/track/crosswind-reels" target="_blank" rel="noopener">Buy on Bandcamp</a>
+                </div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="sc-stonefire-reels.jpg" alt="Stonefire Reels artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Stonefire Reels</h3>
+                <div class="links">
+                  <a class="btn" href="https://soundcloud.com/celticado/stonefire-reels" target="_blank" rel="noopener">Listen</a>
+                  <a class="btn" href="https://celticado.bandcamp.com/track/stonefire-reels" target="_blank" rel="noopener">Buy on Bandcamp</a>
+                </div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="sc-the-long-tide-home.jpg" alt="The Long Tide Home artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>The Long Tide Home</h3>
+                <div class="links">
+                  <a class="btn" href="https://soundcloud.com/celticado/the-long-tide-home" target="_blank" rel="noopener">Listen</a>
+                  <a class="btn" href="https://celticado.bandcamp.com/track/the-long-tide-home" target="_blank" rel="noopener">Buy on Bandcamp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="links x-gap">
+            <a class="btn" href="https://celticado.bandcamp.com" target="_blank" rel="noopener">All recordings on Bandcamp</a>
+            <a class="btn" href="https://soundcloud.com/celticado" target="_blank" rel="noopener">SoundCloud</a>
+            <a class="btn" href="https://open.spotify.com/artist/3JKYy3PkWjQk8hwp0MWd6j" target="_blank" rel="noopener">Spotify</a>
+            <a class="btn" href="https://music.apple.com/us/artist/celticado/405496067" target="_blank" rel="noopener">Apple Music</a>
+          </div>
+        </section>
+
+        <section class="section" id="photos" data-nav="Photos">
+          <div class="head">
+            <p class="head__eyebrow">Photos</p>
+            <h2>On stage, outdoors and at the session.</h2>
+          </div>
+          <div class="x-gallery">
+            <figure class="x-tile"><img src="celticado-live-1.jpg" alt="Bouzouki and fiddle at an indoor gig" loading="lazy" /></figure>
+            <figure class="x-tile"><img src="celticado-live-2.jpg" alt="Guitar and fiddle at an outdoor summer gig under a pavilion" loading="lazy" /></figure>
+            <figure class="x-tile"><img src="celticado-live-3.jpg" alt="Guitar and fiddle on stage" loading="lazy" /></figure>
+            <figure class="x-tile"><img src="celticado-live-4.jpg" alt="Guitar and fiddle on stage, singing" loading="lazy" /></figure>
+            <figure class="x-tile"><img src="celticado-live-5.jpg" alt="Mandolin and fiddle at a St Patrick's show" loading="lazy" /></figure>
+            <figure class="x-tile">
+              <img src="celticado-session-band.jpg" alt="A four-piece session with guitar, fiddle, banjo and bodhrán" loading="lazy" />
+              <figcaption>Playing with friends at a session</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section" id="rates" data-nav="Rates">
+          <div class="head">
+            <p class="head__eyebrow">Weddings: rates and booking</p>
+            <h2>Simple pricing: $150 per musician, per hour.</h2>
+            <p class="head__sub">Choose the size of band that suits your day. One hour minimum.</p>
+          </div>
+          <div class="pair">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Band</th>
+                    <th scope="col">Musicians</th>
+                    <th scope="col">Per hour</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Duo</th>
+                    <td>2</td>
+                    <td class="num">$300</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Trio</th>
+                    <td>3</td>
+                    <td class="num">$450</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Quartet</th>
+                    <td>4</td>
+                    <td class="num">$600</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Travel and expenses <small>Venues more than 50 miles from Granby, MA (01033)</small></th>
+                    <td class="muted">Flat fee</td>
+                    <td class="num">$200</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="breakdown">
+              <dl>
+                <div class="row"><dt>Duo, 1 hour <small>$300 + $200 travel</small></dt><dd>$500</dd></div>
+                <div class="row"><dt>Duo, 2 hours <small>$600 + $200 travel</small></dt><dd>$800</dd></div>
+                <div class="row"><dt>Duo, 3 hours <small>$900 + $200 travel</small></dt><dd>$1,100</dd></div>
+              </dl>
+              <p class="fineprint">Travel stays $200 however long we play.</p>
+            </div>
+          </div>
+
+          <h3 class="x-sub">How a 3-hour booking works</h3>
+          <div class="prose"><p>We play in sets rather than straight through, with a short break between each.</p></div>
+          <ol class="timeline x-gap">
+            <li>
+              <p class="timeline__when">Set 1</p>
+              <div class="timeline__what">Ceremony, then a break.</div>
+            </li>
+            <li>
+              <p class="timeline__when">Set 2</p>
+              <div class="timeline__what">Cocktail hour, then a break.</div>
+            </li>
+            <li>
+              <p class="timeline__when">Set 3</p>
+              <div class="timeline__what">Dinner or reception.</div>
+            </li>
+          </ol>
+
+          <h3 class="x-sub">How much notice we need</h3>
+          <div class="cards">
+            <div>
+              <h3>3 months or more</h3>
+              <p>Time for us to learn new pieces you request: a first dance, a processional, a family favorite.</p>
+            </div>
+            <div>
+              <h3>2 weeks or more</h3>
+              <p>Usually possible, if you're happy choosing from our repertoire.</p>
+            </div>
+            <div>
+              <h3>Last minute</h3>
+              <p>Band cancelled on you? We can often still help, at a higher rate. Just email us.</p>
+            </div>
+          </div>
+
+          <h3 class="x-sub">Booking terms</h3>
+          <div class="cards">
+            <div>
+              <h3>50% deposit</h3>
+              <p>Paid when you book, to hold your date.</p>
+            </div>
+            <div>
+              <h3>Balance on arrival</h3>
+              <p>Paid when we arrive, before we play. Weddings run long after the music ends, and nobody wants to chase the couple mid-celebration.</p>
+            </div>
+            <div>
+              <h3>A meal for the musicians</h3>
+              <p>A full meal, the same one your guests get, before the music starts.</p>
+            </div>
+          </div>
+
+          <div class="links x-gap">
+            <a class="btn" href="mailto:celticado@gmail.com?subject=Wedding%20inquiry">Email us your date and venue</a>
+          </div>
+        </section>
+
+        <section class="section" id="words" data-nav="Kind words">
+          <div class="head">
+            <p class="head__eyebrow">Kind words</p>
+            <h2>What couples and their families say.</h2>
+          </div>
+          <div class="cards">
+            <div>
+              <p class="quote">"Thank you for such beautiful music for our wedding. We were lifted by the beauty of it."</p>
+              <p class="x-cite">Catherine &amp; Jim Shane</p>
+            </div>
+            <div>
+              <p class="quote">"Your music reminded our grandparents of their childhood in Ireland. Thank you, thank you."</p>
+              <p class="x-cite">Mary &amp; John O'Reilly</p>
+            </div>
+            <div>
+              <p class="quote">"Thank you, thank you! The music was beautiful... most of the guests complimented us on our choice of music at the wedding."</p>
+              <p class="x-cite">Tildy Greene, mother of the bride</p>
+            </div>
+            <div>
+              <p class="quote">"Lovely music... it made me weep. Sláinte!"</p>
+              <p class="x-cite">Máire, grandmother of the bride</p>
+            </div>
+            <div>
+              <p class="quote">"We were thrilled to find a traditional Celtic group for our wedding."</p>
+              <p class="x-cite">Wendy &amp; Ralph Peters</p>
+            </div>
+            <div>
+              <p class="quote">"Wow, you guys sound like a full 5-piece band!"</p>
+              <p class="x-cite">Jim Holland, Florence, MA</p>
+            </div>
+            <div>
+              <p class="quote">"I knew you guys were ready and hot to play with the first bow to string!"</p>
+              <p class="x-cite">Louise Dunphy, Celtic Crossings, WMUA 91.1 FM</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="contact" data-nav="Contact">
+          <div class="head">
+            <p class="head__eyebrow">Check your date</p>
+            <h2>Tell us your date, venue and what you have in mind, and we'll get back to you.</h2>
+            <p class="head__sub">Based in Granby, MA and Enfield, CT, playing weddings across Western Massachusetts, the Hartford area and New England.</p>
+          </div>
+          <aside class="callout" aria-label="Get in touch">
+            <p class="callout__head">Get in touch</p>
+            <p class="callout__lead">Email us at <strong>celticado@gmail.com</strong>.</p>
+            <a class="btn" href="mailto:celticado@gmail.com?subject=Wedding%20inquiry">Email celticado@gmail.com</a>
+          </aside>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>
+          Celticado · Granby, MA and Enfield, CT ·
+          <a class="link" href="https://www.facebook.com/thecelticadoband" target="_blank" rel="noopener">Facebook</a> ·
+          <a class="link" href="https://www.youtube.com/@celticado" target="_blank" rel="noopener">YouTube</a> ·
+          <a class="link" href="https://celticado.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a> ·
+          <a class="link" href="https://linktr.ee/celticado" target="_blank" rel="noopener">Linktree</a> ·
+          <a class="link" href="https://celticadoband.blogspot.com" target="_blank" rel="noopener">Blog</a>
+        </p>
+        <nav aria-label="Back to sections" data-auto></nav>
+        <a class="badge" href="https://hark.com/" target="_blank" rel="noopener"><span class="hark-mark"></span><span>built by hark</span></a>
+      </footer>
+    </div>
+    <script src="hark.js"></script>
+  </body>
+</html>
