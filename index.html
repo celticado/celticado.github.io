@@ -39,6 +39,18 @@
       .hero__copy .x-hero-logo { display: block; width: 160px; height: auto; aspect-ratio: 1 / 1; margin: 0 0 16px; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.35)); }
       .x-foot-logo { display: inline-block; width: 64px; height: 64px; vertical-align: middle; margin-right: 8px; }
       @media (max-width: 599px) { .hero__copy .x-hero-logo { width: 110px; margin-bottom: 12px; } }
+      .x-hero .hero__img { object-position: 50% 35%; }
+      .x-hero .hero__copy { grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: center; }
+      .x-hero .hero__copy > * { grid-column: 1 / -1; }
+      .x-hero .hero__eyebrow { grid-row: 1; }
+      .x-hero .hero__copy .x-hero-logo { grid-row: 2; grid-column: 1; width: 96px; margin: 0; }
+      .x-hero .hero__copy h1 { grid-row: 2; grid-column: 2; }
+      @media (min-width: 900px) { .x-hero { min-height: clamp(620px, 76vh, 720px); } }
+      @media (max-width: 899px) {
+        .x-hero .hero__img { height: auto; aspect-ratio: 4 / 3; bottom: auto; object-position: 50% 35%; -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent); }
+        .x-hero .hero__copy { padding-top: 42%; }
+        .x-hero .hero__copy .x-hero-logo { width: 72px; margin: 0; }
+      }
       @media (max-width: 599px) { .x-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
     </style>
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -49,7 +61,7 @@
     <div class="page" id="top">
       <header class="nav glass" data-auto></header>
       <main class="main">
-        <section class="hero">
+        <section class="hero x-hero">
           <img class="hero__img" src="celticado-hero-duo.jpg" alt="The Celticado duo in white shirts playing guitar and fiddle at an indoor gig" />
           <div class="hero__copy">
             <img class="x-hero-logo" src="celticado-logo-360.png" alt="Celticado logo" width="160" height="160" />
@@ -58,12 +70,12 @@
             <p class="hero__sub">Lively, soul-stirring melodies inspired by deep Celtic roots. Music to lift the room and light the heart.</p>
             <p class="hero__meta">A Celtic wedding duo on fiddle, mandolin and guitar</p>
           </div>
-          <aside class="callout" aria-label="Check your date">
-            <p class="callout__head"><span class="hark-mark" data-size="16"></span> Check your date</p>
-            <p class="callout__lead"><strong>Is your day free?</strong> Email us your date and venue.</p>
-            <a class="btn" href="mailto:celticado@gmail.com?subject=Wedding%20inquiry">Email us</a>
-          </aside>
         </section>
+        <aside class="callout" aria-label="Check your date">
+          <p class="callout__head"><span class="hark-mark" data-size="16"></span> Check your date</p>
+          <p class="callout__lead"><strong>Is your day free?</strong> Email us your date and venue.</p>
+          <a class="btn" href="mailto:celticado@gmail.com?subject=Wedding%20inquiry">Email us</a>
+        </aside>
 
         <section class="section" id="about" data-nav="About">
           <div class="head">
