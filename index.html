@@ -36,6 +36,9 @@
       .x-cite { font: var(--type-small); color: var(--text-secondary); margin: 0; }
       .x-gap { margin-top: 20px; }
       .x-sub { font: var(--type-heading); color: var(--text-primary); margin: 40px 0 16px; }
+      .hero__copy .x-hero-logo { display: block; width: 160px; height: auto; aspect-ratio: 1 / 1; margin: 0 0 16px; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.35)); }
+      .x-foot-logo { display: inline-block; width: 64px; height: 64px; vertical-align: middle; margin-right: 8px; }
+      @media (max-width: 599px) { .hero__copy .x-hero-logo { width: 110px; margin-bottom: 12px; } }
       @media (max-width: 599px) { .x-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
     </style>
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -49,6 +52,7 @@
         <section class="hero">
           <img class="hero__img" src="celticado-hero-duo.jpg" alt="The Celticado duo in white shirts playing guitar and fiddle at an indoor gig" />
           <div class="hero__copy">
+            <img class="x-hero-logo" src="celticado-logo-360.png" alt="Celticado logo" width="160" height="160" />
             <p class="hero__eyebrow">Celtic music for your wedding</p>
             <h1>Celticado</h1>
             <p class="hero__sub">Lively, soul-stirring melodies inspired by deep Celtic roots. Music to lift the room and light the heart.</p>
@@ -349,7 +353,8 @@
         </section>
       </main>
       <footer class="foot">
-        <p>
+        <p class="x-foot-brand">
+          <img class="x-foot-logo" src="celticado-logo-128.png" alt="" width="64" height="64" loading="lazy" />
           Celticado · Granby, MA and Enfield, CT ·
           <a class="link" href="https://www.facebook.com/thecelticadoband" target="_blank" rel="noopener">Facebook</a> ·
           <a class="link" href="https://www.youtube.com/@celticado" target="_blank" rel="noopener">YouTube</a> ·
