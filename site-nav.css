@@ -28,20 +28,19 @@
 .site-menu__group.is-open .site-menu__panel { display: block; }
 html:not(.js) .site-menu__group:hover .site-menu__panel, html:not(.js) .site-menu__group:focus-within .site-menu__panel { display: block; }
 @media (max-width: 599px) {
-  .site-nav { border-radius: 24px; gap: 2px; }
-  .site-nav .theme-btn { display: none; }
-  .site-menu__list > li > a, .site-menu__btn { padding: 8px 8px; min-height: var(--tap); font-size: 14px; }
-  .site-nav__home { width: 32px; height: 32px; }
-  .site-nav__home img { width: 28px; height: 28px; }
+  .site-nav { border-radius: 24px; gap: 0; }
+  .site-nav .theme-btn, .site-nav__home { display: none; }
+  .site-menu__list { flex-wrap: nowrap; }
+  .site-menu__list > li > a, .site-menu__btn { padding: 8px 7px; min-height: var(--tap); font-size: 13px; letter-spacing: -0.01em; gap: 2px; }
+  .site-menu__caret { width: 10px; height: 10px; }
   .site-menu__panel { position: fixed; left: 8px; right: 8px; top: auto; min-width: 0; }
   .site-menu__panel a { white-space: normal; min-height: var(--tap); display: flex; align-items: center; }
 }
-@media (max-width: 399px) { .site-menu__list > li > a, .site-menu__btn { padding: 8px 6px; font-size: 13px; } .site-menu__caret { width: 10px; } }
-@media (max-width: 359px) { .site-nav__home { display: none; } }
+@media (max-width: 359px) { .site-menu__list > li > a, .site-menu__btn { padding: 8px 5px; font-size: 12.5px; } }
 /* Footer */
 .site-foot { flex-direction: column; align-items: stretch; justify-content: flex-start; }
 .site-foot__bands { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; padding: 16px 20px; border-radius: var(--r-l, 18px); background: var(--fill-primary); color: var(--text-primary-on); }
-.site-foot__bands p { margin: 0; font-size: var(--size-body, 16px); color: var(--text-secondary-on); }
+.site-foot__bands p { margin: 0; font-size: var(--size-body, 16px); color: var(--text-primary-on); }
 .site-foot__bands strong { color: var(--text-primary-on); }
 .site-foot__bands .btn { background: var(--fill-primary-on); color: var(--text-primary); }
 .site-foot .x-foot-brand { margin: 0; }
@@ -50,3 +49,5 @@ html:not(.js) .site-menu__group:hover .site-menu__panel, html:not(.js) .site-men
 .site-foot__rows nav { align-items: center; }
 .site-foot__label { font: var(--type-tag); color: var(--text-secondary); min-width: 72px; }
 .site-foot nav[data-auto]::before { content: "On this page"; font: var(--type-tag); color: var(--text-secondary); min-width: 72px; align-self: center; }
+.site-foot .x-foot-brand a { color: inherit; text-decoration: none; }
+.site-foot .x-foot-brand a:hover { text-decoration: underline; }
