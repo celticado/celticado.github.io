@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>For Celtic bands | Celticado</title>
+    <meta name="description" content="Celtic band in New England or the Hudson Valley? Register with Celticado and we'll pass along the gig requests we can't take. $10 a year, no commission." />
+    <link rel="canonical" href="https://celticado.github.io/bands/" />
+    <meta property="og:site_name" content="Celticado" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Celtic band? Get the gigs we can't take | Celticado" />
+    <meta property="og:description" content="Register your Celtic band and Celticado will pass along gig requests we can't fill in your area. $10 a year, no commission." />
+    <meta property="og:url" content="https://celticado.github.io/bands/" />
+    <meta property="og:image" content="https://celticado.github.io/celticado-session-band.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Celtic band? Get the gigs we can't take | Celticado" />
+    <meta name="twitter:description" content="Register your Celtic band and Celticado will pass along gig requests we can't fill in your area. $10 a year, no commission." />
+    <meta name="twitter:image" content="https://celticado.github.io/celticado-session-band.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" />
+    <link rel="stylesheet" href="../hark.css" />
+    <style>
+      .x-prose { max-width: 68ch; display: grid; gap: 14px; font-size: var(--size-prose); }
+      .x-prose p, .x-prose ul, .x-prose ol { margin: 0; }
+      .x-prose ol, .x-prose ul { padding-left: 1.4em; display: grid; gap: 8px; }
+      .x-box { max-width: 68ch; display: grid; gap: 12px; padding: 20px; border-radius: var(--r-l); background: var(--fill-tertiary); }
+      .x-box h2, .x-box h3 { font: var(--type-heading); margin: 0; }
+      .x-box p { margin: 0; }
+      .x-form { max-width: 68ch; display: grid; gap: 18px; padding: 20px; border-radius: var(--r-l); background: var(--fill-tertiary); }
+      .x-field { display: grid; gap: 6px; border: 0; margin: 0; padding: 0; }
+      .x-field > label, .x-field legend { font-weight: 600; padding: 0; }
+      .x-field .x-hint { font: var(--type-small); color: var(--text-secondary); font-weight: 400; }
+      .x-form input[type=text], .x-form input[type=email], .x-form textarea {
+        font: inherit; color: var(--text-primary); background: var(--fill-primary-on);
+        border: 1px solid var(--fill-secondary); border-radius: var(--r-s); padding: 10px 12px; width: 100%; box-sizing: border-box; }
+      .x-form textarea { min-height: 96px; resize: vertical; }
+      .x-checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+      .x-checks label { display: inline-flex; gap: 6px; align-items: center; font-weight: 400; }
+      .x-req { color: var(--fill-system-red); }
+      .x-form button.btn { justify-self: start; cursor: pointer; border: 0; font: inherit; }
+      .x-err { color: var(--fill-system-red); font: var(--type-small); margin: 0; }
+      .x-done[hidden], .x-err[hidden], .x-form[hidden] { display: none; }
+      .x-back { display: inline-block; margin: 8px 0 0; }
+    </style>
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="section" id="bands" data-nav="For bands">
+          <div class="head">
+            <p class="head__eyebrow">For Celtic bands</p>
+            <h1>Celtic band? Get the gigs we can't take</h1>
+            <p class="head__sub">People ask Celticado to play weddings, pubs, festivals and parties that we can't take on right now. Rather than say no, we'd like to point them to a good Celtic band near them. Register below and that band could be yours.</p>
+            <a class="link x-back" href="../">← Back to Celticado</a>
+          </div>
+          <div class="x-prose">
+            <h2>How it works</h2>
+            <ol>
+              <li><strong>Register your band</strong> with the form below. It costs <strong>$10 a year</strong>.</li>
+              <li><strong>We email you a secure payment link.</strong> Your listing goes active once it's paid.</li>
+              <li><strong>When Celticado gets a request we can't fill in your area,</strong> we pass it to you by email: who's asking, the date, the place and the kind of event. You deal with them directly and keep your whole fee.</li>
+            </ol>
+            <p><strong>The terms, plainly:</strong> $10 a year, no commission on anything you book, no contract. We can't promise any number of gigs: it depends on what comes in and where. We'll only email you gig requests and the occasional note about the registry.</p>
+          </div>
+        </section>
+
+        <section class="section" id="register" data-nav="Register">
+          <div class="head">
+            <p class="head__eyebrow">Register</p>
+            <h2>Register your band</h2>
+            <p class="head__sub">$10 a year. After you register we email you a secure payment link; your listing goes active once paid. Fields marked <span class="x-req">*</span> are required.</p>
+          </div>
+          <!-- PAYMENT_LINK: pay button goes here once Dex has the payment link set up, e.g.
+               <a class="btn" href="PAYMENT_URL" target="_blank" rel="noopener">Pay $10 for the year</a> -->
+          <iframe name="x-sink" id="x-sink" title="Form submission" style="display:none"></iframe>
+          <form class="x-form" id="band-form" method="POST" target="x-sink"
+                action="https://docs.google.com/forms/d/e/1FAIpQLSdQaf-rr1wcA0pUMHnNbAe6FmclJhpQQQxCNe-ufpzRutU7Hg/formResponse">
+            <div class="x-field"><label for="f-band">Band name <span class="x-req">*</span></label>
+              <input type="text" id="f-band" name="entry.1307559618" required /></div>
+            <div class="x-field"><label for="f-contact">Contact name <span class="x-req">*</span></label>
+              <input type="text" id="f-contact" name="entry.240864553" autocomplete="name" required /></div>
+            <div class="x-field"><label for="f-email">Email <span class="x-req">*</span></label>
+              <input type="email" id="f-email" name="entry.436607521" autocomplete="email" required /></div>
+            <div class="x-field"><label for="f-links">Website / sample links <span class="x-req">*</span> <span class="x-hint">Website, YouTube, Bandcamp, SoundCloud…</span></label>
+              <textarea id="f-links" name="entry.381254546" required></textarea></div>
+            <fieldset class="x-field" id="g-region"><legend>Region served <span class="x-req">*</span></legend>
+              <div class="x-checks">
+                <label><input type="checkbox" name="entry.1480730062" value="New England" /> New England</label>
+                <label><input type="checkbox" name="entry.1480730062" value="Hudson Valley" /> Hudson Valley</label>
+                <label><input type="checkbox" name="entry.1480730062" value="New York (other)" /> New York (other)</label>
+                <label><input type="checkbox" name="entry.1480730062" value="Other" /> Other</label>
+              </div></fieldset>
+            <div class="x-field"><label for="f-towns">Towns / area served <span class="x-hint">e.g. Pioneer Valley, Worcester County, Albany to Kingston</span></label>
+              <input type="text" id="f-towns" name="entry.114078888" /></div>
+            <div class="x-field"><label for="f-lineup">Lineup size <span class="x-req">*</span> <span class="x-hint">solo, duo, trio, 4-piece, or a range</span></label>
+              <input type="text" id="f-lineup" name="entry.2034209167" required /></div>
+            <div class="x-field"><label for="f-inst">Instruments <span class="x-req">*</span></label>
+              <textarea id="f-inst" name="entry.44387292" required></textarea></div>
+            <div class="x-field"><label for="f-styles">Styles <span class="x-req">*</span> <span class="x-hint">Irish, Scottish, Cape Breton, etc.</span></label>
+              <input type="text" id="f-styles" name="entry.1400624548" required /></div>
+            <fieldset class="x-field" id="g-gigs"><legend>Gig types <span class="x-req">*</span></legend>
+              <div class="x-checks">
+                <label><input type="checkbox" name="entry.570610063" value="Weddings" /> Weddings</label>
+                <label><input type="checkbox" name="entry.570610063" value="Pubs" /> Pubs</label>
+                <label><input type="checkbox" name="entry.570610063" value="Festivals" /> Festivals</label>
+                <label><input type="checkbox" name="entry.570610063" value="Private events" /> Private events</label>
+                <label><input type="checkbox" name="entry.570610063" value="Funerals" /> Funerals</label>
+                <label><input type="checkbox" name="entry.570610063" value="Corporate" /> Corporate</label>
+              </div></fieldset>
+            <div class="x-field"><label for="f-fee">Typical fee range</label>
+              <input type="text" id="f-fee" name="entry.1350677816" /></div>
+            <div class="x-field"><label for="f-bio">Short bio</label>
+              <textarea id="f-bio" name="entry.1018281940"></textarea></div>
+            <div class="x-field"><div class="x-checks">
+              <label><input type="checkbox" id="f-consent" name="entry.416591347" value="Celticado may email me gig requests" required /> Celticado may email me gig requests. <span class="x-req">*</span></label>
+            </div></div>
+            <p class="x-err" id="form-err" hidden>Please pick at least one region and one gig type.</p>
+            <button class="btn" type="submit">Register my band</button>
+            <p class="x-hint">Trouble with the form? Use the <a class="link" href="https://docs.google.com/forms/d/e/1FAIpQLSdQaf-rr1wcA0pUMHnNbAe6FmclJhpQQQxCNe-ufpzRutU7Hg/viewform" target="_blank" rel="noopener">same form on Google Forms</a>, or email <a class="link" href="mailto:celticado@mm.st?subject=Celtic%20band%20registration">celticado@mm.st</a>.</p>
+          </form>
+          <div class="x-box x-done" id="form-done" hidden role="status">
+            <h3>Thanks, you're registered</h3>
+            <p>We'll email you a secure payment link for the $10 annual fee. Your listing goes active once it's paid, and then we'll start passing along requests in your area.</p>
+          </div>
+        </section>
+
+        <section class="section" id="sms-booking" data-nav="SMS Booking">
+          <div class="head">
+            <p class="head__eyebrow">Also worth a look</p>
+            <h2>List your band on SMS Booking too</h2>
+            <p class="head__sub">SMS Booking is a directory of live music where venues and event organizers look for bands. It's run by Adam Sweet of Celticado.</p>
+          </div>
+          <div class="x-box">
+            <ul class="x-prose" style="padding-left:1.2em">
+              <li><strong>$10 a year</strong>, no commission.</li>
+              <li>Venues and organizers browse it <strong>for free</strong> and contact you directly.</li>
+              <li>Covers the <strong>Pioneer Valley, the rest of New England and the Hudson Valley</strong> (not New York City).</li>
+              <li>A listing gives you visibility; it doesn't guarantee gigs.</li>
+              <li>Adam reviews every listing before it goes up.</li>
+            </ul>
+            <div class="links"><a class="btn" href="https://sweetmusicstudio.com/booking-join.html" target="_blank" rel="noopener">List your band on SMS Booking</a> <a class="btn" href="https://sweetmusicstudio.com/booking" target="_blank" rel="noopener">Browse the directory</a></div>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>Celticado · traditional Irish and Celtic music · <a class="link" href="../songs/">Songs</a> · <a class="link" href="../albums/">Albums</a> · <a class="link" href="../blog/">Blog</a> · <a class="link" href="../bands/">For bands</a> · <a class="link" href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Sweet Music Studio</a></p>
+        <nav aria-label="Back to sections" data-auto></nav>
+      </footer>
+    </div>
+    <script src="../hark.js"></script>
+    <script>
+      document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="../">Home</a><a href="../albums/">Albums</a><a href="../blog/">Blog</a>'); });
+      (function () {
+        var f = document.getElementById("band-form"), sent = false;
+        f.addEventListener("submit", function (e) {
+          var ok = f.querySelector('#g-region input:checked') && f.querySelector('#g-gigs input:checked');
+          document.getElementById("form-err").hidden = !!ok;
+          if (!ok) { e.preventDefault(); return; }
+          sent = true;
+        });
+        document.getElementById("x-sink").addEventListener("load", function () {
+          if (!sent) return;
+          f.hidden = true; var d = document.getElementById("form-done"); d.hidden = false; d.scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+      })();
+    </script>
+  </body>
+</html>
