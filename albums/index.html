@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" />
     <link rel="stylesheet" href="../hark.css" />
+    <link rel="stylesheet" href="../site-nav.css" />
     <style>
       .x-songs { display: grid; gap: 24px; }
       .x-song { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 20px; padding: 16px; border-radius: var(--r-l); background: var(--fill-tertiary); scroll-margin-top: 80px; }
@@ -29,14 +30,25 @@
   </head>
   <body>
     <div class="page" id="top">
-      <header class="nav glass" data-auto></header>
+      <header class="nav glass site-nav">
+        <a class="site-nav__home" href="../" aria-label="Celticado home"><img src="../celticado-logo-128.png" alt="" width="30" height="30" /></a>
+        <nav class="site-menu" aria-label="Main">
+          <ul class="site-menu__list">
+            <li><a href="../songs/">Songs</a></li><li><a href="../albums/" aria-current="page">Albums</a></li><li><a class="site-menu__bands" href="../bands/">For Bands</a></li><li><a href="../blog/">Blog</a></li><li class="site-menu__group">
+              <button class="site-menu__btn" type="button" aria-expanded="false" aria-controls="booking-menu">Booking<svg class="site-menu__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <ul class="site-menu__panel" id="booking-menu"><li><a href="../#weddings">Weddings &amp; events</a></li><li><a href="../#rates">Rates &amp; booking terms</a></li><li><a href="../#day">Music for your wedding day</a></li><li><a href="../#contact">Check your date</a></li><li><a href="../#words">Kind words from couples</a></li><li><a href="../#watch">Live videos</a></li><li><a href="../#photos">Photos</a></li><li><a href="../#about">About the duo</a></li><li class="site-menu__sep"><a href="../bands/">For Celtic bands: get our overflow gigs</a></li></ul>
+            </li>
+          </ul>
+        </nav>
+        <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark theme"></button>
+      </header>
       <main class="main">
         <section class="section" id="albums" data-nav="Albums">
           <div class="head">
             <p class="head__eyebrow">Albums</p>
             <h1>Three albums</h1>
             <p class="head__sub">Traditional Irish and Celtic tunes and songs: reels with drive, music for a wedding day, and a night at the session. Played by Adam Sweet (fiddle, mandolin), Jim Bunting (guitar, Irish bouzouki, tenor banjo) and Claudine Langille (mandolin, tenor banjo). Each album is a digital download, $12, sent by email.</p>
-            <a class="link x-back" href="../">← Back to Celticado weddings</a>
+            <a class="link x-back" href="../">← Celticado home</a> · <a class="link x-back" href="../songs/">Single songs, $4 →</a>
           </div>
           <div class="x-songs">
           <article class="x-song" id="blast-o-reels">
@@ -75,21 +87,28 @@
           </div>
         </section>
       </main>
-      <footer class="foot">
-        <p>Celticado · Granby, MA · Serving New England since 1997 · <a class="link" href="../">Weddings</a> · <a class="link" href="../bands/">For bands</a> · <a class="link" href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Sweet Music Studio</a></p>
-        <nav aria-label="Back to sections" data-auto></nav>
+      <footer class="foot site-foot">
+        <aside class="site-foot__bands" aria-label="For Celtic bands">
+          <p><strong>Celtic band? Get the gigs we can't take.</strong> $10/yr, no commission.</p>
+          <a class="btn" href="../bands/">For Bands</a>
+        </aside>
+        <p class="x-foot-brand"><img class="x-foot-logo" src="../celticado-logo-128.png" alt="" width="64" height="64" loading="lazy" /> Celticado · traditional Irish and Celtic music · Granby, MA · since 1997</p>
+        <div class="site-foot__rows">
+          <nav aria-label="Music"><span class="site-foot__label">Music</span><a href="../songs/">Songs</a><a href="../albums/">Albums</a><a href="../blog/">Blog</a><a href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Buy at Sweet Music Studio</a><a href="https://celticado.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a><a href="https://www.youtube.com/@celticado" target="_blank" rel="noopener">YouTube</a></nav>
+          <nav aria-label="For bands"><span class="site-foot__label">For bands</span><a href="../bands/">For Bands: $10/yr</a><a href="../bands/#sms-booking">SMS Booking directory</a></nav>
+          <nav aria-label="Booking"><span class="site-foot__label">Booking</span><a href="../#weddings">Weddings &amp; events</a><a href="../#rates">Rates &amp; booking terms</a><a href="../#contact">Check your date</a></nav>
+          <nav aria-label="On this page" data-auto></nav>
+        </div>
       </footer>
     </div>
     <script src="../hark.js"></script>
+    <script src="../site-nav.js"></script>
     <script>
       (function(){var a=new Audio(),cur=null;a.preload='none';
       function stop(){if(cur){cur.classList.remove('on');cur.textContent='▶';}cur=null;}
       a.addEventListener('ended',stop);
       document.querySelectorAll('.x-play').forEach(function(b){b.addEventListener('click',function(){
         if(cur===b){a.pause();stop();return;}stop();a.src=b.dataset.src;a.play();cur=b;b.classList.add('on');b.textContent='❚❚';});});})();
-    </script>
-    <script>
-      document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="../">Weddings</a><a href="../songs/">Songs</a><a href="../blog/">Blog</a><a href="../bands/">For bands</a>'); });
     </script>
   </body>
 </html>

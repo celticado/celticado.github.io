@@ -24,6 +24,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" />
     <link rel="stylesheet" href="../../hark.css" />
+    <link rel="stylesheet" href="../../site-nav.css" />
     <style>
       .x-post { max-width: 68ch; display: grid; gap: 14px; font-size: var(--size-prose); }
       .x-post h2 { font: var(--type-heading); margin: 18px 0 0; }
@@ -52,7 +53,18 @@
   </head>
   <body>
     <div class="page" id="top">
-      <header class="nav glass" data-auto></header>
+      <header class="nav glass site-nav">
+        <a class="site-nav__home" href="../../" aria-label="Celticado home"><img src="../../celticado-logo-128.png" alt="" width="30" height="30" /></a>
+        <nav class="site-menu" aria-label="Main">
+          <ul class="site-menu__list">
+            <li><a href="../../songs/">Songs</a></li><li><a href="../../albums/">Albums</a></li><li><a class="site-menu__bands" href="../../bands/">For Bands</a></li><li><a href="../../blog/" aria-current="page">Blog</a></li><li class="site-menu__group">
+              <button class="site-menu__btn" type="button" aria-expanded="false" aria-controls="booking-menu">Booking<svg class="site-menu__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <ul class="site-menu__panel" id="booking-menu"><li><a href="../../#weddings">Weddings &amp; events</a></li><li><a href="../../#rates">Rates &amp; booking terms</a></li><li><a href="../../#day">Music for your wedding day</a></li><li><a href="../../#contact">Check your date</a></li><li><a href="../../#words">Kind words from couples</a></li><li><a href="../../#watch">Live videos</a></li><li><a href="../../#photos">Photos</a></li><li><a href="../../#about">About the duo</a></li><li class="site-menu__sep"><a href="../../bands/">For Celtic bands: get our overflow gigs</a></li></ul>
+            </li>
+          </ul>
+        </nav>
+        <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark theme"></button>
+      </header>
       <main class="main">
         <section class="section" id="post" data-nav="Post">
           <div class="head">
@@ -101,14 +113,21 @@
           </aside>
         </section>
       </main>
-      <footer class="foot">
-        <p>Celticado · traditional Irish and Celtic music · <a class="link" href="../../songs/">Songs</a> · <a class="link" href="../../albums/">Albums</a> · <a class="link" href="../../blog/">Blog</a> · <a class="link" href="../../blog/feed.xml">RSS</a> · <a class="link" href="../../bands/">For bands</a> · <a class="link" href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Sweet Music Studio</a></p>
-        <nav aria-label="Back to sections" data-auto></nav>
+      <footer class="foot site-foot">
+        <aside class="site-foot__bands" aria-label="For Celtic bands">
+          <p><strong>Celtic band? Get the gigs we can't take.</strong> $10/yr, no commission.</p>
+          <a class="btn" href="../../bands/">For Bands</a>
+        </aside>
+        <p class="x-foot-brand"><img class="x-foot-logo" src="../../celticado-logo-128.png" alt="" width="64" height="64" loading="lazy" /> Celticado · traditional Irish and Celtic music · Granby, MA · since 1997</p>
+        <div class="site-foot__rows">
+          <nav aria-label="Music"><span class="site-foot__label">Music</span><a href="../../songs/">Songs</a><a href="../../albums/">Albums</a><a href="../../blog/">Blog</a><a href="../../blog/feed.xml">RSS</a><a href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Buy at Sweet Music Studio</a><a href="https://celticado.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a><a href="https://www.youtube.com/@celticado" target="_blank" rel="noopener">YouTube</a></nav>
+          <nav aria-label="For bands"><span class="site-foot__label">For bands</span><a href="../../bands/">For Bands: $10/yr</a><a href="../../bands/#sms-booking">SMS Booking directory</a></nav>
+          <nav aria-label="Booking"><span class="site-foot__label">Booking</span><a href="../../#weddings">Weddings &amp; events</a><a href="../../#rates">Rates &amp; booking terms</a><a href="../../#contact">Check your date</a></nav>
+          <nav aria-label="On this page" data-auto></nav>
+        </div>
       </footer>
     </div>
     <script src="../../hark.js"></script>
-    <script>
-      document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="../../songs/">Songs</a><a href="../../albums/">Albums</a><a href="../../blog/">Blog</a><a href="../../bands/">For bands</a>'); });
-    </script>
+    <script src="../../site-nav.js"></script>
   </body>
 </html>

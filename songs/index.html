@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" />
     <link rel="stylesheet" href="../hark.css" />
+    <link rel="stylesheet" href="../site-nav.css" />
     <style>
       .x-songs { display: grid; gap: 24px; }
       .x-song { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 20px; padding: 16px; border-radius: var(--r-l); background: var(--fill-tertiary); scroll-margin-top: 80px; }
@@ -26,14 +27,25 @@
   </head>
   <body>
     <div class="page" id="top">
-      <header class="nav glass" data-auto></header>
+      <header class="nav glass site-nav">
+        <a class="site-nav__home" href="../" aria-label="Celticado home"><img src="../celticado-logo-128.png" alt="" width="30" height="30" /></a>
+        <nav class="site-menu" aria-label="Main">
+          <ul class="site-menu__list">
+            <li><a href="../songs/" aria-current="page">Songs</a></li><li><a href="../albums/">Albums</a></li><li><a class="site-menu__bands" href="../bands/">For Bands</a></li><li><a href="../blog/">Blog</a></li><li class="site-menu__group">
+              <button class="site-menu__btn" type="button" aria-expanded="false" aria-controls="booking-menu">Booking<svg class="site-menu__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <ul class="site-menu__panel" id="booking-menu"><li><a href="../#weddings">Weddings &amp; events</a></li><li><a href="../#rates">Rates &amp; booking terms</a></li><li><a href="../#day">Music for your wedding day</a></li><li><a href="../#contact">Check your date</a></li><li><a href="../#words">Kind words from couples</a></li><li><a href="../#watch">Live videos</a></li><li><a href="../#photos">Photos</a></li><li><a href="../#about">About the duo</a></li><li class="site-menu__sep"><a href="../bands/">For Celtic bands: get our overflow gigs</a></li></ul>
+            </li>
+          </ul>
+        </nav>
+        <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark theme"></button>
+      </header>
       <main class="main">
         <section class="section" id="songs" data-nav="Songs">
           <div class="head">
             <p class="head__eyebrow">Listen</p>
             <h1>Songs</h1>
-            <p class="head__sub">Every Celticado recording, originals and traditional sets, newest first. Press play to listen right here, then buy any track to support the band. New recordings are added as they're released. Further down: the Woodkerne album, where the band began.</p>
-            <a class="link x-back" href="../">← Back to Celticado weddings</a> · <a class="link x-back" href="../albums/">Our three albums →</a>
+            <p class="head__sub">Every Celticado recording, originals and traditional sets, newest first. Press play to listen right here, then buy any track to support the band. New recordings are added as they're released. Further down: a quick list of every song, then the Woodkerne album, where the band began.</p>
+            <a class="link x-back" href="../">← Celticado home</a> · <a class="link x-back" href="../albums/">Our three albums →</a>
           </div>
           <div class="x-songs">
           <article class="x-song" id="a-bridegrooms-delight">
@@ -218,36 +230,6 @@
           </article>
           </div>
         </section>
-        <section class="section" id="woodkerne" data-nav="Woodkerne">
-          <div class="head">
-            <p class="head__eyebrow">Where it started</p>
-            <h2>Woodkerne: Back to the Forest</h2>
-            <p class="head__sub">Before Celticado there was Woodkerne, the band that started at the Fire &amp; Water Cafe in Northampton in July 1997. Nine traditional Irish and Celtic sets, with the core Celticado players on every track.</p>
-          </div>
-          <article class="x-song" id="back-to-the-forest">
-            <img class="x-song__art" src="https://f4.bcbits.com/img/a1183377498_10.jpg" alt="Woodkerne, Back to the Forest cover art" loading="lazy" />
-            <div class="x-song__body">
-              <p class="x-song__when">Woodkerne · Traditional · 9 tracks · album $12</p>
-              <h3>Back to the Forest</h3>
-              <p>Adam Sweet on fiddle and mandolin, John Rough on banjo, Paul Burton on guitar and Andy Wiener on bodhrán. Reels, jigs and old ballads, from Johnny Williams to The Foggy Foggy Dew.</p>
-              <div class="links"><a class="btn" href="https://adamsweet.bandcamp.com/album/woodkerne-back-to-the-forest" target="_blank" rel="noopener">Listen &amp; buy the album</a></div>
-            </div>
-          </article>
-          <table style="margin-top:20px">
-            <thead><tr><th>Track</th><th>Length</th><th>Buy</th></tr></thead>
-            <tbody>
-              <tr><td>1. Johnny Williams / Pipe on the Hob</td><td>3:45</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/johnny-williams-pipe-on-the-hob" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
-              <tr><td>2. Ireland’s Green Shore / The Butterfly</td><td>6:37</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/ireland-s-green-shore-the-butterfly" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
-              <tr><td>3. The Musical Priest / Pigeon on a Gate</td><td>2:58</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/the-musical-priest-pigeon-on-a-gate" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
-              <tr><td>4. John Stevenson’s into Pastures of Plenty</td><td>5:38</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/john-stevenson-s-into-pastures-of-plenty" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
-              <tr><td>5. Barnyards of Delgaty</td><td>3:43</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/barnyards-of-delgaty" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
-              <tr><td>6. Calliope House / Cowboy&#x27;s Jig</td><td>3:55</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/calliope-house-cowboys-jig" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
-              <tr><td>7. The Old Copper Plate</td><td>3:17</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/the-old-copper-plate" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
-              <tr><td>8. The Blackthorn Stick</td><td>3:34</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/the-blackthorn-stick" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
-              <tr><td>9. The Foggy Foggy Dew</td><td>6:47</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/the-foggy-foggy-dew" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
-            </tbody>
-          </table>
-        </section>
         <section class="section" id="all-songs" data-nav="All songs">
           <div class="head">
             <p class="head__eyebrow">Full list</p>
@@ -285,15 +267,52 @@
             <a class="btn" href="https://music.apple.com/us/artist/celticado/405496067" target="_blank" rel="noopener">Apple Music</a>
           </div>
         </section>
+        <section class="section" id="woodkerne" data-nav="Woodkerne">
+          <div class="head">
+            <p class="head__eyebrow">Where it started</p>
+            <h2>Woodkerne: Back to the Forest</h2>
+            <p class="head__sub">Before Celticado there was Woodkerne, the band that started at the Fire &amp; Water Cafe in Northampton in July 1997. Nine traditional Irish and Celtic sets, with the core Celticado players on every track.</p>
+          </div>
+          <article class="x-song" id="back-to-the-forest">
+            <img class="x-song__art" src="https://f4.bcbits.com/img/a1183377498_10.jpg" alt="Woodkerne, Back to the Forest cover art" loading="lazy" />
+            <div class="x-song__body">
+              <p class="x-song__when">Woodkerne · Traditional · 9 tracks · album $12</p>
+              <h3>Back to the Forest</h3>
+              <p>Adam Sweet on fiddle and mandolin, John Rough on banjo, Paul Burton on guitar and Andy Wiener on bodhrán. Reels, jigs and old ballads, from Johnny Williams to The Foggy Foggy Dew.</p>
+              <div class="links"><a class="btn" href="https://adamsweet.bandcamp.com/album/woodkerne-back-to-the-forest" target="_blank" rel="noopener">Listen &amp; buy the album</a></div>
+            </div>
+          </article>
+          <table style="margin-top:20px">
+            <thead><tr><th>Track</th><th>Length</th><th>Buy</th></tr></thead>
+            <tbody>
+              <tr><td>1. Johnny Williams / Pipe on the Hob</td><td>3:45</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/johnny-williams-pipe-on-the-hob" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
+              <tr><td>2. Ireland’s Green Shore / The Butterfly</td><td>6:37</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/ireland-s-green-shore-the-butterfly" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
+              <tr><td>3. The Musical Priest / Pigeon on a Gate</td><td>2:58</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/the-musical-priest-pigeon-on-a-gate" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
+              <tr><td>4. John Stevenson’s into Pastures of Plenty</td><td>5:38</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/john-stevenson-s-into-pastures-of-plenty" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
+              <tr><td>5. Barnyards of Delgaty</td><td>3:43</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/barnyards-of-delgaty" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
+              <tr><td>6. Calliope House / Cowboy&#x27;s Jig</td><td>3:55</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/calliope-house-cowboys-jig" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
+              <tr><td>7. The Old Copper Plate</td><td>3:17</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/the-old-copper-plate" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
+              <tr><td>8. The Blackthorn Stick</td><td>3:34</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/the-blackthorn-stick" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
+              <tr><td>9. The Foggy Foggy Dew</td><td>6:47</td><td><a class="link" href="https://adamsweet.bandcamp.com/track/the-foggy-foggy-dew" target="_blank" rel="noopener">Listen &amp; buy</a></td></tr>
+            </tbody>
+          </table>
+        </section>
       </main>
-      <footer class="foot">
-        <p>Celticado · Granby, MA · Serving New England since 1997 · <a class="link" href="../">Weddings</a> · <a class="link" href="../bands/">For bands</a> · <a class="link" href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Sweet Music Studio</a></p>
-        <nav aria-label="Back to sections" data-auto></nav>
+      <footer class="foot site-foot">
+        <aside class="site-foot__bands" aria-label="For Celtic bands">
+          <p><strong>Celtic band? Get the gigs we can't take.</strong> $10/yr, no commission.</p>
+          <a class="btn" href="../bands/">For Bands</a>
+        </aside>
+        <p class="x-foot-brand"><img class="x-foot-logo" src="../celticado-logo-128.png" alt="" width="64" height="64" loading="lazy" /> Celticado · traditional Irish and Celtic music · Granby, MA · since 1997</p>
+        <div class="site-foot__rows">
+          <nav aria-label="Music"><span class="site-foot__label">Music</span><a href="../songs/">Songs</a><a href="../albums/">Albums</a><a href="../blog/">Blog</a><a href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Buy at Sweet Music Studio</a><a href="https://celticado.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a><a href="https://www.youtube.com/@celticado" target="_blank" rel="noopener">YouTube</a></nav>
+          <nav aria-label="For bands"><span class="site-foot__label">For bands</span><a href="../bands/">For Bands: $10/yr</a><a href="../bands/#sms-booking">SMS Booking directory</a></nav>
+          <nav aria-label="Booking"><span class="site-foot__label">Booking</span><a href="../#weddings">Weddings &amp; events</a><a href="../#rates">Rates &amp; booking terms</a><a href="../#contact">Check your date</a></nav>
+          <nav aria-label="On this page" data-auto></nav>
+        </div>
       </footer>
     </div>
     <script src="../hark.js"></script>
-    <script>
-      document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="../">Weddings</a><a href="../albums/">Albums</a><a href="../blog/">Blog</a><a href="../bands/">For bands</a>'); });
-    </script>
+    <script src="../site-nav.js"></script>
   </body>
 </html>

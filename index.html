@@ -3,7 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Celticado: Celtic Music for Your Wedding</title>
+    <title>Celticado: Irish &amp; Celtic Music, Albums and Songs</title>
+    <meta name="description" content="Celticado: traditional Irish and Celtic reels, jigs, airs and songs. Three albums at $12 and songs at $4, as digital downloads. Also available for weddings in New England." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -11,6 +12,7 @@
       href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
     />
     <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="site-nav.css" />
     <link rel="stylesheet" href="hark-hero.css" />
     <style>
       .x-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 16px; }
@@ -52,6 +54,33 @@
         .x-hero .hero__copy .x-hero-logo { width: 72px; margin: 0; }
       }
       @media (max-width: 599px) { .x-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+      .x-hero-cta { margin-top: 6px; }
+      .x-btn-strong { background: var(--fill-primary); color: var(--text-primary-on); }
+      .x-hero .x-btn-strong { background: #f5f5f7; color: #1d1d1f; }
+      .x-albums { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+      .x-album { margin: 0; border-radius: var(--r-l); overflow: hidden; background: var(--fill-tertiary); display: flex; flex-direction: column; }
+      .x-album img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+      .x-album__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+      .x-album__body h3 { font: var(--type-heading); margin: 0; }
+      .x-album__body p { margin: 0; }
+      .x-album__meta { font: var(--type-small); color: var(--text-secondary); }
+      .x-album .links { margin-top: auto; }
+      .x-price { font: var(--type-heading); }
+      .x-songlist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 10px; }
+      .x-songrow { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 12px; padding: 12px 14px; border-radius: var(--r-m); background: var(--fill-tertiary); }
+      .x-songrow__name { display: flex; flex-direction: column; min-width: 0; }
+      .x-songrow__name a { font: var(--type-label); color: var(--text-primary); text-decoration: none; }
+      .x-songrow__name a:hover { text-decoration: underline; }
+      .x-songrow__name span { font: var(--type-small); color: var(--text-secondary); }
+      .x-songrow__price { font: var(--type-label); color: var(--text-secondary); }
+      .x-songrow__links { display: flex; align-items: center; gap: 12px; }
+      .x-bands__box { display: grid; gap: 12px; padding: clamp(20px, 4vw, 36px); border-radius: var(--r-xl, 24px); background: var(--fill-primary); color: var(--text-primary-on); }
+      .x-bands__box h2 { margin: 0; color: var(--text-primary-on); }
+      .x-bands__box p { margin: 0; max-width: 60ch; color: var(--text-secondary-on); }
+      .x-bands__box p strong { color: var(--text-primary-on); }
+      .x-bands__box .head__eyebrow { color: var(--text-secondary-on); }
+      .x-bands__box .btn { background: var(--fill-primary-on); color: var(--text-primary); }
+      @media (max-width: 599px) { .x-songrow { grid-template-columns: minmax(0, 1fr) auto; } .x-songrow__price { display: none; } }
     </style>
   <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -59,23 +88,160 @@
 </head>
   <body>
     <div class="page" id="top">
-      <header class="nav glass" data-auto></header>
+      <header class="nav glass site-nav">
+        <a class="site-nav__home" href="" aria-current="page" aria-label="Celticado home"><img src="celticado-logo-128.png" alt="" width="30" height="30" /></a>
+        <nav class="site-menu" aria-label="Main">
+          <ul class="site-menu__list">
+            <li><a href="songs/">Songs</a></li><li><a href="albums/">Albums</a></li><li><a class="site-menu__bands" href="bands/">For Bands</a></li><li><a href="blog/">Blog</a></li><li class="site-menu__group">
+              <button class="site-menu__btn" type="button" aria-expanded="false" aria-controls="booking-menu">Booking<svg class="site-menu__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <ul class="site-menu__panel" id="booking-menu"><li><a href="#weddings">Weddings &amp; events</a></li><li><a href="#rates">Rates &amp; booking terms</a></li><li><a href="#day">Music for your wedding day</a></li><li><a href="#contact">Check your date</a></li><li><a href="#words">Kind words from couples</a></li><li><a href="#watch">Live videos</a></li><li><a href="#photos">Photos</a></li><li><a href="#about">About the duo</a></li><li class="site-menu__sep"><a href="bands/">For Celtic bands: get our overflow gigs</a></li></ul>
+            </li>
+          </ul>
+        </nav>
+        <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark theme"></button>
+      </header>
       <main class="main">
         <section class="hero x-hero">
           <img class="hero__img" src="celticado-hero-duo.jpg" alt="The Celticado duo in white shirts playing guitar and fiddle at an indoor gig" />
           <div class="hero__copy">
             <img class="x-hero-logo" src="celticado-logo-360.png" alt="Celticado logo" width="160" height="160" />
-            <p class="hero__eyebrow">Celtic music for your wedding</p>
+            <p class="hero__eyebrow">Traditional Irish &amp; Celtic music</p>
             <h1>Celticado</h1>
             <p class="hero__sub">Lively, soul-stirring melodies inspired by deep Celtic roots. Music to lift the room and light the heart.</p>
-            <p class="hero__meta">A Celtic wedding duo on fiddle, mandolin and guitar</p>
+            <p class="hero__meta">Three albums, $12 each · songs $4 each · digital downloads by email</p>
+            <div class="links x-hero-cta"><a class="btn x-btn-strong" href="#music">Listen &amp; buy</a> <a class="btn" href="songs/">All songs</a></div>
           </div>
         </section>
-        <aside class="callout" aria-label="Check your date">
-          <p class="callout__head">Check your date</p>
-          <p class="callout__lead"><strong>Is your day free?</strong> Email us your date and venue.</p>
-          <a class="btn" href="mailto:celticado@gmail.com?subject=Wedding%20inquiry">Email us</a>
-        </aside>
+        <section class="section" id="music" data-nav="Albums">
+          <div class="head">
+            <p class="head__eyebrow">Albums</p>
+            <h2>Three albums of Irish and Celtic music, $12 each.</h2>
+            <p class="head__sub">Digital downloads (MP3), sent by email. Every one can also be sent as a gift.</p>
+          </div>
+          <div class="x-albums">
+            <article class="x-album">
+              <a href="albums/#blast-o-reels"><img src="albums/celticado-blast-o-reels.jpg" alt="Blast O Reels album cover" loading="lazy" /></a>
+              <div class="x-album__body">
+                <h3>Blast O Reels</h3>
+                <p class="x-album__meta">8 tracks · 30:50 · digital album</p>
+                <p>Eight sets of traditional Irish reels and jigs with real lift.</p>
+                <p class="x-price">$12</p>
+                <div class="links"><a class="btn x-btn-strong" href="https://sweetmusicstudio.com/albums#album-celticado-blast-o-reels" target="_blank" rel="noopener">Buy · $12</a> <a class="btn" href="albums/#blast-o-reels">Listen to previews</a></div>
+              </div>
+            </article>
+            <article class="x-album">
+              <a href="albums/#music-for-weddings"><img src="albums/celticado-music-for-weddings.jpg" alt="Music For Weddings album cover" loading="lazy" /></a>
+              <div class="x-album__body">
+                <h3>Music For Weddings</h3>
+                <p class="x-album__meta">8 tracks · 34:49 · digital album</p>
+                <p>Airs, processionals and dance tunes in the order a wedding day unfolds.</p>
+                <p class="x-price">$12</p>
+                <div class="links"><a class="btn x-btn-strong" href="https://sweetmusicstudio.com/albums#album-celticado-music-for-weddings" target="_blank" rel="noopener">Buy · $12</a> <a class="btn" href="albums/#music-for-weddings">Listen to previews</a></div>
+              </div>
+            </article>
+            <article class="x-album">
+              <a href="albums/#celtic-sessions"><img src="albums/celticado-celtic-sessions.jpg" alt="Celtic Sessions album cover" loading="lazy" /></a>
+              <div class="x-album__body">
+                <h3>Celtic Sessions</h3>
+                <p class="x-album__meta">9 tracks · 41:23 · digital album</p>
+                <p>Songs and tunes passed around the table at a good session.</p>
+                <p class="x-price">$12</p>
+                <div class="links"><a class="btn x-btn-strong" href="https://sweetmusicstudio.com/albums#album-celticado-celtic-sessions" target="_blank" rel="noopener">Buy · $12</a> <a class="btn" href="albums/#celtic-sessions">Listen to previews</a></div>
+              </div>
+            </article>
+          </div>
+          <div class="links x-gap"><a class="btn" href="albums/">See all three albums</a> <a class="btn" href="https://sweetmusicstudio.com/albums#celticado" target="_blank" rel="noopener">Buy at Sweet Music Studio</a></div>
+        </section>
+        <section class="section" id="songs" data-nav="Songs">
+          <div class="head">
+            <p class="head__eyebrow">Songs</p>
+            <h2>Buy a single song for $4.</h2>
+            <p class="head__sub">Original reels and sets, plus traditional tunes. Listen in full on our Songs page, then buy the MP3, sent by email.</p>
+          </div>
+          <ul class="x-songlist">
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#a-bridegrooms-delight">A Bridegroom's Delight</a><span>Traditional · 3:20</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#a-bridegrooms-delight">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#a-bridegrooms-delight" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#wind-on-the-slates">Wind on the Slates</a><span>Original · 3:06</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#wind-on-the-slates">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#wind-on-the-slates" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#amhr-n-an-fhadais">Amhrán an Fhadais</a><span>Original song · 2:56</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#amhr-n-an-fhadais">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#amhran-an-fhadais" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#the-ballycarra-set">The Ballycarra Set</a><span>Original · 2:19</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#the-ballycarra-set">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#the-ballycarra-set" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#meascra-de-thr-r-l">Meascra de Thrí Ríl</a><span>Original · 3:02</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#meascra-de-thr-r-l">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#meascra-de-thr-r-l" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#tr-r-l-eile">Trí Ríl Eile</a><span>Original · 3:01</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#tr-r-l-eile">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#tr-r-l-eile" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#stonefire-reels">Stonefire Reels</a><span>Original · 2:08</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#stonefire-reels">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#stonefire-reels" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#crosswind-reels">Crosswind Reels</a><span>Original · 2:16</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#crosswind-reels">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#crosswind-reels" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#the-long-tide-home">The Long Tide Home</a><span>Original · 2:05</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#the-long-tide-home">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#the-long-tide-home" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#atlantic-reel-set-1">Atlantic Reel Set 1</a><span>Original · 2:22</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#atlantic-reel-set-1">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#atlantic-reel-set-1" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#atlantic-reel-set-2">Atlantic Reel Set 2</a><span>Original · 2:22</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#atlantic-reel-set-2">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#atlantic-reel-set-2" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#cambridge-to-connemara">Cambridge to Connemara</a><span>Original · 4:10</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#cambridge-to-connemara">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#cambridge-to-connemara" target="_blank" rel="noopener">Buy · $4</a></div></li>
+            <li class="x-songrow"><div class="x-songrow__name"><a href="songs/#an-traoin">An Traoin</a><span>Original · 3:15</span></div><span class="x-songrow__price">$4</span><div class="x-songrow__links"><a class="link" href="songs/#an-traoin">Listen</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#an-traoin" target="_blank" rel="noopener">Buy · $4</a></div></li>
+          </ul>
+          <div class="links x-gap"><a class="btn x-btn-strong" href="songs/">All 18 songs</a> <a class="btn" href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Buy songs at Sweet Music Studio</a></div>
+        </section>
+
+        <section class="section" id="listen" data-nav="Listen">
+          <div class="head">
+            <p class="head__eyebrow">Listen</p>
+            <h2>Three recordings to start with.</h2>
+            <p class="head__sub">Play them on SoundCloud, or find us on your favorite service.</p>
+          </div>
+          <div class="x-tracks">
+            <article class="x-track">
+              <img src="sc-crosswind-reels.jpg" alt="Crosswind Reels artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Crosswind Reels</h3>
+                <div class="links">
+                  <a class="btn" href="https://soundcloud.com/celticado/crosswind-reels" target="_blank" rel="noopener">Listen</a>
+                  <a class="btn" href="https://celticado.bandcamp.com/track/crosswind-reels" target="_blank" rel="noopener">Buy on Bandcamp</a>
+                </div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="sc-stonefire-reels.jpg" alt="Stonefire Reels artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Stonefire Reels</h3>
+                <div class="links">
+                  <a class="btn" href="https://soundcloud.com/celticado/stonefire-reels" target="_blank" rel="noopener">Listen</a>
+                  <a class="btn" href="https://celticado.bandcamp.com/track/stonefire-reels" target="_blank" rel="noopener">Buy on Bandcamp</a>
+                </div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="sc-the-long-tide-home.jpg" alt="The Long Tide Home artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>The Long Tide Home</h3>
+                <div class="links">
+                  <a class="btn" href="https://soundcloud.com/celticado/the-long-tide-home" target="_blank" rel="noopener">Listen</a>
+                  <a class="btn" href="https://celticado.bandcamp.com/track/the-long-tide-home" target="_blank" rel="noopener">Buy on Bandcamp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="links x-gap">
+            <a class="btn" href="songs/">All our songs</a> <a class="btn" href="albums/">Our three albums</a>
+            <a class="btn" href="https://celticado.bandcamp.com" target="_blank" rel="noopener">All recordings on Bandcamp</a>
+            <a class="btn" href="https://soundcloud.com/celticado" target="_blank" rel="noopener">SoundCloud</a>
+            <a class="btn" href="https://open.spotify.com/artist/3JKYy3PkWjQk8hwp0MWd6j" target="_blank" rel="noopener">Spotify</a>
+            <a class="btn" href="https://music.apple.com/us/artist/celticado/405496067" target="_blank" rel="noopener">Apple Music</a>
+          </div>
+        </section>
+        <section class="section x-bands" id="for-bands" data-nav="For bands">
+          <div class="x-bands__box">
+            <p class="head__eyebrow">For Celtic bands</p>
+            <h2>Celtic band? Get the gigs we can't take.</h2>
+            <p>People ask us to play weddings, pubs, festivals and parties we can't fit in. Register your band and we pass those requests on to you. <strong>$10/yr, no commission.</strong> You keep your whole fee.</p>
+            <div class="links"><a class="btn" href="bands/">Register your band</a></div>
+          </div>
+        </section>
+        <section class="section" id="weddings" data-nav="Weddings">
+          <div class="head">
+            <p class="head__eyebrow">Booking</p>
+            <h2>Celtic music for your wedding.</h2>
+            <p class="head__sub">Celticado plays weddings, parties and other occasions across Western Massachusetts, the Hartford area and New England. Rates, how it works and how to check your date are below.</p>
+          </div>
+          <aside class="callout" aria-label="Check your date">
+            <p class="callout__head">Check your date</p>
+            <p class="callout__lead"><strong>Is your day free?</strong> Email us your date and venue.</p>
+            <a class="btn" href="mailto:celticado@gmail.com?subject=Wedding%20inquiry">Email us</a>
+          </aside>
+        </section>
 
         <section class="section" id="about" data-nav="About">
           <div class="head">
@@ -144,52 +310,6 @@
           </div>
           <div class="links x-gap">
             <a class="btn" href="https://www.youtube.com/@celticado/videos" target="_blank" rel="noopener">More live videos on YouTube</a>
-          </div>
-        </section>
-
-        <section class="section" id="listen" data-nav="Listen">
-          <div class="head">
-            <p class="head__eyebrow">Listen</p>
-            <h2>Three recordings to start with.</h2>
-          </div>
-          <div class="x-tracks">
-            <article class="x-track">
-              <img src="sc-crosswind-reels.jpg" alt="Crosswind Reels artwork" loading="lazy" />
-              <div class="x-track__body">
-                <h3>Crosswind Reels</h3>
-                <div class="links">
-                  <a class="btn" href="https://soundcloud.com/celticado/crosswind-reels" target="_blank" rel="noopener">Listen</a>
-                  <a class="btn" href="https://celticado.bandcamp.com/track/crosswind-reels" target="_blank" rel="noopener">Buy on Bandcamp</a>
-                </div>
-              </div>
-            </article>
-            <article class="x-track">
-              <img src="sc-stonefire-reels.jpg" alt="Stonefire Reels artwork" loading="lazy" />
-              <div class="x-track__body">
-                <h3>Stonefire Reels</h3>
-                <div class="links">
-                  <a class="btn" href="https://soundcloud.com/celticado/stonefire-reels" target="_blank" rel="noopener">Listen</a>
-                  <a class="btn" href="https://celticado.bandcamp.com/track/stonefire-reels" target="_blank" rel="noopener">Buy on Bandcamp</a>
-                </div>
-              </div>
-            </article>
-            <article class="x-track">
-              <img src="sc-the-long-tide-home.jpg" alt="The Long Tide Home artwork" loading="lazy" />
-              <div class="x-track__body">
-                <h3>The Long Tide Home</h3>
-                <div class="links">
-                  <a class="btn" href="https://soundcloud.com/celticado/the-long-tide-home" target="_blank" rel="noopener">Listen</a>
-                  <a class="btn" href="https://celticado.bandcamp.com/track/the-long-tide-home" target="_blank" rel="noopener">Buy on Bandcamp</a>
-                </div>
-              </div>
-            </article>
-          </div>
-          <div class="links x-gap">
-            <a class="btn" href="songs/">All our songs</a> <a class="btn" href="albums/">Our three albums</a>
-            <a class="btn" href="https://celticado.bandcamp.com" target="_blank" rel="noopener">All recordings on Bandcamp</a>
-            <a class="btn" href="https://soundcloud.com/celticado" target="_blank" rel="noopener">SoundCloud</a>
-            <a class="btn" href="https://open.spotify.com/artist/3JKYy3PkWjQk8hwp0MWd6j" target="_blank" rel="noopener">Spotify</a>
-            <a class="btn" href="https://music.apple.com/us/artist/celticado/405496067" target="_blank" rel="noopener">Apple Music</a>
           </div>
         </section>
 
@@ -368,21 +488,21 @@
           </aside>
         </section>
       </main>
-      <footer class="foot">
-        <p class="x-foot-brand">
-          <img class="x-foot-logo" src="celticado-logo-128.png" alt="" width="64" height="64" loading="lazy" />
-          Celticado · Granby, MA ·
-          <a class="link" href="https://www.youtube.com/@celticado" target="_blank" rel="noopener">YouTube</a> ·
-          <a class="link" href="songs/">Songs</a> · <a class="link" href="albums/">Albums</a> · <a class="link" href="blog/">Blog</a> ·
-          <a class="link" href="https://celticado.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a> · <a class="link" href="bands/">For bands</a> ·
-          <a class="link" href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Sweet Music Studio</a>
-        </p>
-        <nav aria-label="Back to sections" data-auto></nav>
+      <footer class="foot site-foot">
+        <aside class="site-foot__bands" aria-label="For Celtic bands">
+          <p><strong>Celtic band? Get the gigs we can't take.</strong> $10/yr, no commission.</p>
+          <a class="btn" href="bands/">For Bands</a>
+        </aside>
+        <p class="x-foot-brand"><img class="x-foot-logo" src="celticado-logo-128.png" alt="" width="64" height="64" loading="lazy" /> Celticado · traditional Irish and Celtic music · Granby, MA · since 1997</p>
+        <div class="site-foot__rows">
+          <nav aria-label="Music"><span class="site-foot__label">Music</span><a href="songs/">Songs</a><a href="albums/">Albums</a><a href="blog/">Blog</a><a href="https://sweetmusicstudio.com/catalog#celticado" target="_blank" rel="noopener">Buy at Sweet Music Studio</a><a href="https://celticado.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a><a href="https://www.youtube.com/@celticado" target="_blank" rel="noopener">YouTube</a></nav>
+          <nav aria-label="For bands"><span class="site-foot__label">For bands</span><a href="bands/">For Bands: $10/yr</a><a href="bands/#sms-booking">SMS Booking directory</a></nav>
+          <nav aria-label="Booking"><span class="site-foot__label">Booking</span><a href="#weddings">Weddings &amp; events</a><a href="#rates">Rates &amp; booking terms</a><a href="#contact">Check your date</a></nav>
+          <nav aria-label="On this page" data-auto></nav>
+        </div>
       </footer>
     </div>
     <script src="hark.js"></script>
-    <script>
-      document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="songs/">Songs</a><a href="albums/">Albums</a><a href="blog/">Blog</a><a href="bands/">For bands</a>'); });
-    </script>
+    <script src="site-nav.js"></script>
   </body>
 </html>
