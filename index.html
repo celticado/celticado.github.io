@@ -13,6 +13,7 @@
     />
     <link rel="stylesheet" href="hark.css" />
     <link rel="stylesheet" href="site-nav.css?v=3" />
+    <link rel="stylesheet" href="fan-list.css?v=1" />
     <link rel="stylesheet" href="hark-hero.css" />
     <style>
       .x-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 16px; }
@@ -487,6 +488,41 @@
             <a class="btn" href="mailto:celticado@gmail.com?subject=Wedding%20inquiry">Email celticado@gmail.com</a>
           </aside>
         </section>
+        <!-- fan-list -->
+        <section class="section x-fan" id="fan-list" data-nav="Fan list">
+          <div class="head">
+            <p class="head__eyebrow">Fan list</p>
+            <h2>Get new tunes first</h2>
+            <p class="head__sub">A short email when we release something new. No spam, unsubscribe anytime.</p>
+          </div>
+          <iframe name="fan-sink" id="fan-sink" title="Fan list signup" style="display:none"></iframe>
+          <form class="x-fan__form" id="fan-form" method="POST" target="fan-sink" action="https://docs.google.com/forms/d/e/1FAIpQLSfJvKG5Z4fecZrqMfNmtmT1apD6bylpyKWorWqQEQ47a8X72w/formResponse">
+            <div class="x-fan__row">
+              <div class="x-fan__field"><label for="fan-email">Email <span class="x-fan__req">*</span></label>
+                <input type="email" id="fan-email" name="entry.439388766" autocomplete="email" required /></div>
+              <div class="x-fan__field"><label for="fan-name">First name <span class="x-fan__hint">optional</span></label>
+                <input type="text" id="fan-name" name="entry.838012140" autocomplete="given-name" /></div>
+            </div>
+            <label class="x-fan__check"><input type="checkbox" name="entry.850422846" value="Send me new tunes and album news from Celticado" required /> Send me new tunes and album news from Celticado. <span class="x-fan__req">*</span></label>
+            <button class="btn" type="submit">Sign me up</button>
+            <p class="x-fan__hint">Unsubscribe: reply “unsubscribe” to <a class="link" href="mailto:celticado@mm.st?subject=unsubscribe">celticado@mm.st</a> and we’ll take you off the list.</p>
+          </form>
+          <div class="x-fan__done" id="fan-done" hidden role="status">
+            <h3>Thanks, you’re on the list</h3>
+            <p>We’ll send you a short email when we release something new. To unsubscribe, reply “unsubscribe” to <a class="link" href="mailto:celticado@mm.st?subject=unsubscribe">celticado@mm.st</a>.</p>
+          </div>
+          <script>
+            (function () {
+              var f = document.getElementById("fan-form"), sent = false;
+              f.addEventListener("submit", function () { sent = true; });
+              document.getElementById("fan-sink").addEventListener("load", function () {
+                if (!sent) return;
+                f.hidden = true; document.getElementById("fan-done").hidden = false;
+              });
+            })();
+          </script>
+        </section>
+        <!-- /fan-list -->
       </main>
       <footer class="foot site-foot">
         <aside class="site-foot__bands" aria-label="For Celtic bands">

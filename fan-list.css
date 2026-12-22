@@ -1,0 +1,16 @@
+/* Fan mailing-list signup block (see fan_list.py in the site tools). Matches the For Bands form styles. */
+.x-fan__form, .x-fan__done { max-width: 68ch; display: grid; gap: 14px; padding: 20px; border-radius: var(--r-l); background: var(--fill-tertiary); }
+.x-fan__row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.x-fan__field { display: grid; gap: 6px; }
+.x-fan__field > label { font-weight: 600; }
+.x-fan__form input[type=text], .x-fan__form input[type=email] {
+  font: inherit; color: var(--text-primary); background: var(--fill-primary-on);
+  border: 1px solid var(--fill-secondary); border-radius: var(--r-s); padding: 10px 12px; width: 100%; box-sizing: border-box; }
+.x-fan__check { display: inline-flex; gap: 8px; align-items: flex-start; }
+.x-fan__check input { margin-top: 4px; }
+.x-fan__req { color: var(--fill-system-red); }
+.x-fan__hint { font: var(--type-small); color: var(--text-secondary); font-weight: 400; margin: 0; }
+.x-fan__form button.btn { justify-self: start; cursor: pointer; border: 0; font: inherit; }
+.x-fan__done h3 { font: var(--type-heading); margin: 0; }
+.x-fan__done p { margin: 0; }
+.x-fan__form[hidden], .x-fan__done[hidden] { display: none; }
